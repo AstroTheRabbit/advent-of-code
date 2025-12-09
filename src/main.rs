@@ -101,5 +101,7 @@ fn y2025() {
     // println!("  day 7, part 1: {}", y2025::d7::solve_pt1());
     // println!("  day 7, part 2: {}", y2025::d7::solve_pt2());
     // println!("  day 8, part 1: {}", y2025::d8::solve_pt1());
-    println!("  day 8, part 2: {}", y2025::d8::solve_pt2());
+    // println!("  day 8, part 2: {}", y2025::d8::solve_pt2());
+    println!("  day 9, part 1: {}", y2025::d9::solve_pt1());
+    // println!("  day 9, part 2: {}", y2025::d9::solve_pt2()); // TODO
 }
