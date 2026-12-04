@@ -69,7 +69,7 @@ pub fn solve_pt2() -> u32 {
             for y0 in 0..y1 {
                 for x0 in 0..=x1 {
 
-                    // * Bottom-most corners.
+                    // * Top-left-most corners.
                     if !grid[y0][x1] || !grid[y1][x0] {
                         continue;
                     }
@@ -87,7 +87,7 @@ pub fn solve_pt2() -> u32 {
                         continue;
                     }
 
-                    // * Top-most corners.
+                    // * Bottom-right-most corners.
                     if !grid[y2][x3] || !grid[y3][x2] {
                         continue;
                     }
