@@ -159,6 +159,9 @@ fn y2026() {
     // println!("  day 3, part 1: {}", y2026::d3::solve_pt1());
     // println!("  day 3, part 2: {}", y2026::d3::solve_pt2());
 
-    println!("  day 4, part 1: {}", y2026::d4::solve_pt1());
-    println!("  day 4, part 2: {}", y2026::d4::solve_pt2());
+    // println!("  day 4, part 1: {}", y2026::d4::solve_pt1());
+    // println!("  day 4, part 2: {}", y2026::d4::solve_pt2());
+
+    println!("  day 5, part 1: {}", y2026::d5::solve_pt1());
+    println!("  day 5, part 2: {}", y2026::d5::solve_pt2());
 }
